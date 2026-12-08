@@ -1,0 +1,7 @@
+url: https://github.com/natgurlain/dsh-prompt-improver
+name: natgurlain/dsh-prompt-improver
+category: ui
+description:
+  en: 'Improve button for the composer: rewrites a typed or dictated draft in place using matching project files and the conversation, checks that links, numbers and code survived and that named files exist, and can be undone. Optional Auto-improve on send skips short replies.'
+  zh: '输入框“改进”按钮：结合匹配的项目文件和当前对话，就地改写键入或听写的草稿，检查链接、数字和代码是否保留、提到的文件是否存在，并可撤销。可选在发送时自动改进，短回复直接发送。'
+tarball: https://github.com/natgurlain/dsh-prompt-improver/releases/download/v0.1.0/dsh-prompt-improver-plugin-v0.1.0.tgz
